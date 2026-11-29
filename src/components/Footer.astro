@@ -11,8 +11,7 @@ const year = new Date().getFullYear();
   <ul>
     <li>
       Whitepaper: <a href={site.whitepaper}>PDF</a> / <a href={site.whitepaperHtml}>HTML</a>.
-      Licensed under <i>CC BY-NC 4.0</i>. DOI: <a href={site.whitepaperDoi}>{site.whitepaperDoiId}</a>
-      via CERN/Zenodo, indexed by OpenAIRE.
+      Licensed under <i>CC BY-NC 4.0</i>. DOI: <a href={site.whitepaperDoi}>{site.whitepaperDoiId}</a> via CERN/Zenodo, indexed by OpenAIRE.
     </li>
     <li>
       Repository: <a href={site.github}>GitHub</a>. Software under <i>Apache 2.0</i>; hardware
@@ -40,6 +39,16 @@ const year = new Date().getFullYear();
         alt="OpenAIRE"
         width="108"
         height="40"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+    <a href="https://ktema.systems/">
+      <img
+        src="/images/ktema.svg"
+        alt="Ktema Systems"
+        width="220"
+        height="30"
         loading="lazy"
         decoding="async"
       />
