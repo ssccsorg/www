@@ -216,9 +216,6 @@ export const engagements = [
     name: 'osless',
     href: 'https://osless.net/',
     body: 'an affiliated community programme for bare-metal experiments: a free-participation lab, a shared shelf of copy-and-cite tools, one image with the compilers and CAD tools, and a lab space over the records.',
-    items: [
-      { label: 'Lab Space', href: 'https://space.osless.net/' },
-      { label: 'Repository', href: 'https://github.com/ssccsorg/osless' },
-    ],
+    items: [],
   },
 ] as const;
