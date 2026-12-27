@@ -41,69 +41,13 @@ export const elsewhere = [
   { label: 'Code', href: site.github },
 ] as const;
 
-// Order the page reads in: the reader's questions first, the depth below them.
+// Order the page reads in: the reader's questions first.
 export const nav = [
   { id: 'work', label: 'Current work' },
   { id: 'projects', label: 'Projects' },
   { id: 'domains', label: 'Application domains' },
   { id: 'engagements', label: 'Engagements' },
   { id: 'sponsorship', label: 'Sponsorship' },
-  { id: 'model', label: 'The model' },
-  { id: 'architecture', label: 'Architecture' },
-  { id: 'principles', label: 'Design principles' },
-] as const;
-
-// Primitives of the ontology, in the order the monument builds them.
-export const primitives = [
-  {
-    name: 'Segment S = (c, id)',
-    body: 'Immutable. Sits on the coordinate space, and carries an identity derived from its coordinates: a hash of them in general, and the coordinate itself wherever the coordinate structure is self-validating.',
-  },
-  {
-    name: 'Scheme Σ = (A, R, L, O)',
-    body: 'Static structure that binds Segments into a layout. It is compiled, and it is not interpreted at run time.',
-  },
-  {
-    name: 'Field F = (C, T)',
-    body: 'Raises a constraint potential over the coordinate space. The admissible set A(Σ, F) is the region where C holds.',
-  },
-  {
-    name: 'Observation Ω',
-    body: 'Applies the Field to the Scheme and produces one projection per admissible Segment. No data is moved: the layout already places each Segment at its address.',
-  },
-  {
-    name: 'Projection P = Ω(Σ, F)',
-    body: 'Computed per observation, and not stored. A projection is defined by the Scheme, the Field, and the Field version it resolved against.',
-  },
-  {
-    name: 'Data D = I(P)',
-    body: 'What a projection yields where it is recorded. A system state is the Data its observations have written.',
-  },
-] as const;
-
-// Properties the model is designed around, stated as claims the implementation is
-// expected to bear out.
-export const principles = [
-  {
-    name: 'Energy and data movement',
-    body: 'Data movement dominates the energy cost of modern computing, and most of it exists to carry operands to a fixed execution point. The model keeps the structure stationary and moves no data during observation, so computation is not paid for twice, once in arithmetic and once in transport.',
-  },
-  {
-    name: 'Parallelism',
-    body: 'Parallelism is inherent to the structure rather than added to it. Independent sub-graphs within a Scheme are observed concurrently, and no locks or synchronisation are needed because there is no shared mutable state for them to guard.',
-  },
-  {
-    name: 'Compilation',
-    body: 'Structural descriptions are compiled into the hardware substrate at build time. There is no runtime interpretation: the structural document is embedded into execution itself, and the artefact and the specification remain the same object.',
-  },
-  {
-    name: 'Security and auditability',
-    body: 'Security and auditability follow from the structure rather than from added features. Immutable Segments carry cryptographic identity by design, independent sub-graphs share no mutable state and are observed without synchronisation, and every observation is deterministic and traceable from blueprint to result.',
-  },
-  {
-    name: 'Digital sovereignty',
-    body: 'Digital sovereignty is a design property. Policy sandboxes are enforced at the binary level, so an organisation or an individual keeps control of its computational environment, free of proprietary lock-in.',
-  },
 ] as const;
 
 // Domains where the constraint the model addresses is the binding one.

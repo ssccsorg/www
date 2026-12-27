@@ -36,18 +36,13 @@ import { site } from '../consts';
       <a href="https://docs.ssccs.org/projects/nexus">neXus</a>, and{' '}
       <a href="https://docs.ssccs.org/projects/kinetics">kineTics</a>.
     </p>
-
-    <p class="intro__open">
-      <a href="#brief" data-depth-open>The brief</a>
-    </p>
-    
     
   </div>
 </div>
 
 <style>
   /* Scene is held behind the opening block and bleeds past it on every side, so the
-     model is present before the reader reaches the Model section. */
+     model is present before the reader reaches the sections below. */
   .intro {
     position: relative;
   }
@@ -96,26 +91,6 @@ import { site } from '../consts';
     margin-bottom: 1.1rem;
   }
 
-  /* Control that opens the brief below, an outlined box on the page colour, runs the
-     same open and scroll as the group's own header. */
-  .intro__open {
-    margin: 28px;
-    text-align: center;
-  }
-
-  .intro__open a {
-    display: inline-block;
-    padding: 8px 14px;
-    border: 1px solid var(--line);
-    background: none;
-    color: var(--fg);
-    font-size: 0.9rem;
-    text-decoration: none;
-  }
-
-  .intro__open a:hover {
-    color: var(--fg-3);
-  }
 
   @media (max-width: 768px) {
     .title-row {

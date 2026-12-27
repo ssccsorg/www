@@ -23,7 +23,7 @@ const { backdrop = false } = Astro.props;
     <noscript>
       <p class="monument__note">
         The scene is drawn in the browser and needs WebGL. The primitives it shows are defined in
-        the Model section.
+        the SSCCS whitepaper.
       </p>
     </noscript>
   </div>
@@ -120,7 +120,7 @@ const { backdrop = false } = Astro.props;
   import { MONUMENT_SCENE } from '../lib/monument';
 
   const UNAVAILABLE =
-    'The interactive scene needs WebGL, which this browser did not provide. The same primitives are described in the Model section.';
+    'The interactive scene needs WebGL, which this browser did not provide. The same primitives are described in the SSCCS whitepaper.';
 
   const figure = document.querySelector<HTMLElement>('[data-monument]');
   const stage = figure && figure.querySelector('[data-stage]');
